@@ -33,6 +33,7 @@ jack's leetcode log
 | ------- |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/officialjackliu/jack_leet_code/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0112-path-sum](https://github.com/officialjackliu/jack_leet_code/tree/master/0112-path-sum) |
+| [0637-average-of-levels-in-binary-tree](https://github.com/officialjackliu/jack_leet_code/tree/master/0637-average-of-levels-in-binary-tree) |
 | [3558-number-of-ways-to-assign-edge-weights-i](https://github.com/officialjackliu/jack_leet_code/tree/master/3558-number-of-ways-to-assign-edge-weights-i) |
 ## Depth-First Search
 |  |
@@ -40,6 +41,7 @@ jack's leetcode log
 | [0112-path-sum](https://github.com/officialjackliu/jack_leet_code/tree/master/0112-path-sum) |
 | [0200-number-of-islands](https://github.com/officialjackliu/jack_leet_code/tree/master/0200-number-of-islands) |
 | [0210-course-schedule-ii](https://github.com/officialjackliu/jack_leet_code/tree/master/0210-course-schedule-ii) |
+| [0637-average-of-levels-in-binary-tree](https://github.com/officialjackliu/jack_leet_code/tree/master/0637-average-of-levels-in-binary-tree) |
 | [3558-number-of-ways-to-assign-edge-weights-i](https://github.com/officialjackliu/jack_leet_code/tree/master/3558-number-of-ways-to-assign-edge-weights-i) |
 ## Array
 |  |
@@ -367,6 +369,7 @@ jack's leetcode log
 | ------- |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/officialjackliu/jack_leet_code/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0112-path-sum](https://github.com/officialjackliu/jack_leet_code/tree/master/0112-path-sum) |
+| [0637-average-of-levels-in-binary-tree](https://github.com/officialjackliu/jack_leet_code/tree/master/0637-average-of-levels-in-binary-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -374,6 +377,7 @@ jack's leetcode log
 | [0200-number-of-islands](https://github.com/officialjackliu/jack_leet_code/tree/master/0200-number-of-islands) |
 | [0210-course-schedule-ii](https://github.com/officialjackliu/jack_leet_code/tree/master/0210-course-schedule-ii) |
 | [0322-coin-change](https://github.com/officialjackliu/jack_leet_code/tree/master/0322-coin-change) |
+| [0637-average-of-levels-in-binary-tree](https://github.com/officialjackliu/jack_leet_code/tree/master/0637-average-of-levels-in-binary-tree) |
 ## Knapsack Problem
 |  |
 | ------- |
