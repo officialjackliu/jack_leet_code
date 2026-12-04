@@ -181,6 +181,7 @@ jack's leetcode log
 | [0242-valid-anagram](https://github.com/officialjackliu/jack_leet_code/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/officialjackliu/jack_leet_code/tree/master/0290-word-pattern) |
 | [0380-insert-delete-getrandom-o1](https://github.com/officialjackliu/jack_leet_code/tree/master/0380-insert-delete-getrandom-o1) |
+| [0981-time-based-key-value-store](https://github.com/officialjackliu/jack_leet_code/tree/master/0981-time-based-key-value-store) |
 | [1189-maximum-number-of-balloons](https://github.com/officialjackliu/jack_leet_code/tree/master/1189-maximum-number-of-balloons) |
 | [1331-rank-transform-of-an-array](https://github.com/officialjackliu/jack_leet_code/tree/master/1331-rank-transform-of-an-array) |
 | [1357-apply-discount-every-n-orders](https://github.com/officialjackliu/jack_leet_code/tree/master/1357-apply-discount-every-n-orders) |
@@ -218,6 +219,7 @@ jack's leetcode log
 | [0227-basic-calculator-ii](https://github.com/officialjackliu/jack_leet_code/tree/master/0227-basic-calculator-ii) |
 | [0242-valid-anagram](https://github.com/officialjackliu/jack_leet_code/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/officialjackliu/jack_leet_code/tree/master/0290-word-pattern) |
+| [0981-time-based-key-value-store](https://github.com/officialjackliu/jack_leet_code/tree/master/0981-time-based-key-value-store) |
 | [1189-maximum-number-of-balloons](https://github.com/officialjackliu/jack_leet_code/tree/master/1189-maximum-number-of-balloons) |
 | [1592-rearrange-spaces-between-words](https://github.com/officialjackliu/jack_leet_code/tree/master/1592-rearrange-spaces-between-words) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/officialjackliu/jack_leet_code/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -266,6 +268,7 @@ jack's leetcode log
 |  |
 | ------- |
 | [0380-insert-delete-getrandom-o1](https://github.com/officialjackliu/jack_leet_code/tree/master/0380-insert-delete-getrandom-o1) |
+| [0981-time-based-key-value-store](https://github.com/officialjackliu/jack_leet_code/tree/master/0981-time-based-key-value-store) |
 | [1357-apply-discount-every-n-orders](https://github.com/officialjackliu/jack_leet_code/tree/master/1357-apply-discount-every-n-orders) |
 ## Randomized
 |  |
@@ -289,6 +292,7 @@ jack's leetcode log
 | [0069-sqrtx](https://github.com/officialjackliu/jack_leet_code/tree/master/0069-sqrtx) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/officialjackliu/jack_leet_code/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/officialjackliu/jack_leet_code/tree/master/0209-minimum-size-subarray-sum) |
+| [0981-time-based-key-value-store](https://github.com/officialjackliu/jack_leet_code/tree/master/0981-time-based-key-value-store) |
 ## Sliding Window
 |  |
 | ------- |
