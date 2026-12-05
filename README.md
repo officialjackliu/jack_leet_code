@@ -41,6 +41,7 @@ jack's leetcode log
 | [0112-path-sum](https://github.com/officialjackliu/jack_leet_code/tree/master/0112-path-sum) |
 | [0200-number-of-islands](https://github.com/officialjackliu/jack_leet_code/tree/master/0200-number-of-islands) |
 | [0210-course-schedule-ii](https://github.com/officialjackliu/jack_leet_code/tree/master/0210-course-schedule-ii) |
+| [0399-evaluate-division](https://github.com/officialjackliu/jack_leet_code/tree/master/0399-evaluate-division) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/officialjackliu/jack_leet_code/tree/master/0637-average-of-levels-in-binary-tree) |
 | [3558-number-of-ways-to-assign-edge-weights-i](https://github.com/officialjackliu/jack_leet_code/tree/master/3558-number-of-ways-to-assign-edge-weights-i) |
 ## Array
@@ -84,6 +85,7 @@ jack's leetcode log
 | [0289-game-of-life](https://github.com/officialjackliu/jack_leet_code/tree/master/0289-game-of-life) |
 | [0322-coin-change](https://github.com/officialjackliu/jack_leet_code/tree/master/0322-coin-change) |
 | [0380-insert-delete-getrandom-o1](https://github.com/officialjackliu/jack_leet_code/tree/master/0380-insert-delete-getrandom-o1) |
+| [0399-evaluate-division](https://github.com/officialjackliu/jack_leet_code/tree/master/0399-evaluate-division) |
 | [0628-maximum-product-of-three-numbers](https://github.com/officialjackliu/jack_leet_code/tree/master/0628-maximum-product-of-three-numbers) |
 | [1331-rank-transform-of-an-array](https://github.com/officialjackliu/jack_leet_code/tree/master/1331-rank-transform-of-an-array) |
 | [1357-apply-discount-every-n-orders](https://github.com/officialjackliu/jack_leet_code/tree/master/1357-apply-discount-every-n-orders) |
@@ -222,6 +224,7 @@ jack's leetcode log
 | [0227-basic-calculator-ii](https://github.com/officialjackliu/jack_leet_code/tree/master/0227-basic-calculator-ii) |
 | [0242-valid-anagram](https://github.com/officialjackliu/jack_leet_code/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/officialjackliu/jack_leet_code/tree/master/0290-word-pattern) |
+| [0399-evaluate-division](https://github.com/officialjackliu/jack_leet_code/tree/master/0399-evaluate-division) |
 | [0981-time-based-key-value-store](https://github.com/officialjackliu/jack_leet_code/tree/master/0981-time-based-key-value-store) |
 | [1189-maximum-number-of-balloons](https://github.com/officialjackliu/jack_leet_code/tree/master/1189-maximum-number-of-balloons) |
 | [1592-rearrange-spaces-between-words](https://github.com/officialjackliu/jack_leet_code/tree/master/1592-rearrange-spaces-between-words) |
@@ -312,6 +315,7 @@ jack's leetcode log
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/officialjackliu/jack_leet_code/tree/master/0128-longest-consecutive-sequence) |
 | [0200-number-of-islands](https://github.com/officialjackliu/jack_leet_code/tree/master/0200-number-of-islands) |
+| [0399-evaluate-division](https://github.com/officialjackliu/jack_leet_code/tree/master/0399-evaluate-division) |
 ## Matrix
 |  |
 | ------- |
@@ -386,6 +390,7 @@ jack's leetcode log
 | [0200-number-of-islands](https://github.com/officialjackliu/jack_leet_code/tree/master/0200-number-of-islands) |
 | [0210-course-schedule-ii](https://github.com/officialjackliu/jack_leet_code/tree/master/0210-course-schedule-ii) |
 | [0322-coin-change](https://github.com/officialjackliu/jack_leet_code/tree/master/0322-coin-change) |
+| [0399-evaluate-division](https://github.com/officialjackliu/jack_leet_code/tree/master/0399-evaluate-division) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/officialjackliu/jack_leet_code/tree/master/0637-average-of-levels-in-binary-tree) |
 ## Knapsack Problem
 |  |
@@ -399,6 +404,7 @@ jack's leetcode log
 |  |
 | ------- |
 | [0210-course-schedule-ii](https://github.com/officialjackliu/jack_leet_code/tree/master/0210-course-schedule-ii) |
+| [0399-evaluate-division](https://github.com/officialjackliu/jack_leet_code/tree/master/0399-evaluate-division) |
 ## Topological Sort
 |  |
 | ------- |
@@ -407,4 +413,16 @@ jack's leetcode log
 |  |
 | ------- |
 | [0253-meeting-rooms-ii](https://github.com/officialjackliu/jack_leet_code/tree/master/0253-meeting-rooms-ii) |
+## Shortest Path
+|  |
+| ------- |
+| [0399-evaluate-division](https://github.com/officialjackliu/jack_leet_code/tree/master/0399-evaluate-division) |
+## Bellman–Ford Algorithm
+|  |
+| ------- |
+| [0399-evaluate-division](https://github.com/officialjackliu/jack_leet_code/tree/master/0399-evaluate-division) |
+## Floyd–Warshall Algorithm
+|  |
+| ------- |
+| [0399-evaluate-division](https://github.com/officialjackliu/jack_leet_code/tree/master/0399-evaluate-division) |
 <!---LeetCode Topics End-->
