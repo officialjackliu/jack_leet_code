@@ -79,6 +79,7 @@ jack's leetcode log
 | [0219-contains-duplicate-ii](https://github.com/officialjackliu/jack_leet_code/tree/master/0219-contains-duplicate-ii) |
 | [0228-summary-ranges](https://github.com/officialjackliu/jack_leet_code/tree/master/0228-summary-ranges) |
 | [0238-product-of-array-except-self](https://github.com/officialjackliu/jack_leet_code/tree/master/0238-product-of-array-except-self) |
+| [0253-meeting-rooms-ii](https://github.com/officialjackliu/jack_leet_code/tree/master/0253-meeting-rooms-ii) |
 | [0274-h-index](https://github.com/officialjackliu/jack_leet_code/tree/master/0274-h-index) |
 | [0289-game-of-life](https://github.com/officialjackliu/jack_leet_code/tree/master/0289-game-of-life) |
 | [0322-coin-change](https://github.com/officialjackliu/jack_leet_code/tree/master/0322-coin-change) |
@@ -116,6 +117,7 @@ jack's leetcode log
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/officialjackliu/jack_leet_code/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/officialjackliu/jack_leet_code/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/officialjackliu/jack_leet_code/tree/master/0202-happy-number) |
+| [0253-meeting-rooms-ii](https://github.com/officialjackliu/jack_leet_code/tree/master/0253-meeting-rooms-ii) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/officialjackliu/jack_leet_code/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/officialjackliu/jack_leet_code/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/officialjackliu/jack_leet_code/tree/master/3867-sum-of-gcd-of-formed-pairs) |
@@ -128,6 +130,7 @@ jack's leetcode log
 | [0088-merge-sorted-array](https://github.com/officialjackliu/jack_leet_code/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/officialjackliu/jack_leet_code/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/officialjackliu/jack_leet_code/tree/master/0242-valid-anagram) |
+| [0253-meeting-rooms-ii](https://github.com/officialjackliu/jack_leet_code/tree/master/0253-meeting-rooms-ii) |
 | [0274-h-index](https://github.com/officialjackliu/jack_leet_code/tree/master/0274-h-index) |
 | [0628-maximum-product-of-three-numbers](https://github.com/officialjackliu/jack_leet_code/tree/master/0628-maximum-product-of-three-numbers) |
 | [1331-rank-transform-of-an-array](https://github.com/officialjackliu/jack_leet_code/tree/master/1331-rank-transform-of-an-array) |
@@ -255,6 +258,7 @@ jack's leetcode log
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/officialjackliu/jack_leet_code/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0134-gas-station](https://github.com/officialjackliu/jack_leet_code/tree/master/0134-gas-station) |
 | [0135-candy](https://github.com/officialjackliu/jack_leet_code/tree/master/0135-candy) |
+| [0253-meeting-rooms-ii](https://github.com/officialjackliu/jack_leet_code/tree/master/0253-meeting-rooms-ii) |
 | [1833-maximum-ice-cream-bars](https://github.com/officialjackliu/jack_leet_code/tree/master/1833-maximum-ice-cream-bars) |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/officialjackliu/jack_leet_code/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/officialjackliu/jack_leet_code/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
@@ -279,6 +283,7 @@ jack's leetcode log
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/officialjackliu/jack_leet_code/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/officialjackliu/jack_leet_code/tree/master/0238-product-of-array-except-self) |
+| [0253-meeting-rooms-ii](https://github.com/officialjackliu/jack_leet_code/tree/master/0253-meeting-rooms-ii) |
 | [1732-find-the-highest-altitude](https://github.com/officialjackliu/jack_leet_code/tree/master/1732-find-the-highest-altitude) |
 | [3364-minimum-positive-sum-subarray](https://github.com/officialjackliu/jack_leet_code/tree/master/3364-minimum-positive-sum-subarray) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/officialjackliu/jack_leet_code/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
@@ -398,4 +403,8 @@ jack's leetcode log
 |  |
 | ------- |
 | [0210-course-schedule-ii](https://github.com/officialjackliu/jack_leet_code/tree/master/0210-course-schedule-ii) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0253-meeting-rooms-ii](https://github.com/officialjackliu/jack_leet_code/tree/master/0253-meeting-rooms-ii) |
 <!---LeetCode Topics End-->
