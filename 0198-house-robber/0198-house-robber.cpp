@@ -14,16 +14,13 @@ public:
     */
     int rob(vector<int>& nums) {
         int n = nums.size();
-        vector<int> n_robs(n + 1, -1);
-        n_robs[n] = 0;
-        for (int i = n - 1; i >= 0; i--) {
-            if (i == n - 1) {
-                n_robs[i] = nums[i];
-
-            } else {
-                n_robs[i] = max(nums[i] + n_robs[i + 2], n_robs[i + 1]);
-            }
+        vector<int> n_robs(n + 1, 0);
+        n_robs[0] = 0;
+        n_robs[1] = nums[0];
+        for (int i = 2; i <= n; i++) {
+            // at every i, we can choose to rob a house to skip it 
+            n_robs[i] = max(nums[i- 1] + n_robs[i - 2], n_robs[i -1]);
         }
-        return n_robs[0];
+        return n_robs[n];
     }
 };
